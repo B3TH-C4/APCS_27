@@ -14,6 +14,7 @@ class starter {
         int diff = sc.nextInt();
         sc.nextLine();
 
+        
         /* 
             Basics of the game:
             - Given a set of words, the player must memorize the colors
@@ -33,8 +34,46 @@ class starter {
         // Notice: for the colors, you must concatenate "BRIGHT_" or "BG_" to the input parameter to get the bright or background versions of the colors.
 
         // Feel free to comment out the test code above when you start your assignment
+    
+       String [] col = new String[5];
+       String stitch = "color";
 
-        if(diff == 1){
+       
+       String ans;
+       if(diff == 1){
+            while(true){
+                for(x = 0; x < 5; x++){
+                    col[x] = col.getColorWord();
+                    System.out.println(col[x]);
+                }
+                printArray(col);
+                delay(5);
+                System.out.println("GO");
+                int count = 0;
+                while(count< 5){
+                    ans = sc.nextLine();
+                    count++;
+                
+                }
+                if(ans.equals(col[count-1]) && ans.equals(col[count-2]) && ans.equals(col[count-3]) && ans.equals(col[count-4])){
+                    System.out.println("YAYYYY that's correct would you like to play again");
+                    String yes = sc.nextLine();
+                    if (yes.equals("no") || yes.equals("No") || yes.equals("n") || yes.equals("N")){
+                        System.out.println("ok");
+                        break;
+                    }
+                    else{
+                        System.out.println("ok");
+                    }
+                }
+                else{
+                    System.out.println("that was wrong goodbye");
+                    break;
+                }
+                
+            }
+        
+            
             /*
                 Difficulty level 1:
                     The user will receive a series of colors as words (ex. "Red", "Blue", "Green", etc.)
@@ -60,6 +99,37 @@ class starter {
 
         }
         else if(diff == 2){
+            while(true){
+                for(x = 0; x < 5; x++){
+                    col[x] = col.getColorWord();
+                    System.out.println(col[x]);
+                }
+                printArray(col);
+                delay(5);
+                System.out.println("GO");
+                int count = 0;
+                while(count< 5){
+                    ans = sc.nextLine();
+                    count++;
+                
+                }
+                if(ans.equals(col[count-1]) && ans.equals(col[count-2]) && ans.equals(col[count-3]) && ans.equals(col[count-4])){
+                    System.out.println("YAYYYY that's correct would you like to play again");
+                    String yes = sc.nextLine();
+                    if (yes.equals("no") || yes.equals("No") || yes.equals("n") || yes.equals("N")){
+                        System.out.println("ok");
+                        break;
+                    }
+                    else{
+                        System.out.println("ok");
+                    }
+                }
+                else{
+                    System.out.println("that was wrong goodbye");
+                    break;
+                }
+                
+            }
             /*
                 Difficulty level 2:
                     This should act the same as difficulty level 1 with the following changes:
@@ -72,6 +142,37 @@ class starter {
 
         }
         else if(diff == 3){
+            while(true){
+                for(x = 0; x < 5; x++){
+                    col[x] = col.getColorWord();
+                    System.out.println(col[x] + getbackground(stitch));
+                }
+                printArray(col);
+                delay(5);
+                System.out.println("GO");
+                int count = 0;
+                while(count< 5){
+                    ans = sc.nextLine();
+                    count++;
+                
+                }
+                if(ans.equals(col[count-1]) && ans.equals(col[count-2]) && ans.equals(col[count-3]) && ans.equals(col[count-4])){
+                    System.out.println("YAYYYY that's correct would you like to play again");
+                    String yes = sc.nextLine();
+                    if (yes.equals("no") || yes.equals("No") || yes.equals("n") || yes.equals("N")){
+                        System.out.println("ok");
+                        break;
+                    }
+                    else{
+                        System.out.println("ok");
+                    }
+                }
+                else{
+                    System.out.println("that was wrong goodbye");
+                    break;
+                }
+                
+            }
             /*
                 Difficulty level 3:
                     This should act the same as difficulty level 2 with the following changes:

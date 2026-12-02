@@ -8,7 +8,8 @@ import java.util.Scanner;
 import java.util.Random;
 
 
-public class BaseClass {
+public class jiuJitsu() {
+	
 	public BaseClass() {
 		
 		
