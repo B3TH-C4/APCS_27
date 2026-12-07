@@ -32,6 +32,34 @@ class starter {
 			System.out.println();
 
 			// Your code goes here.
+			if(choice.equals("1")){
+				System.out.println("file: " + textFile);
+
+			}
+			else if(choice.equals("2")){
+				printsArray(arr);
+			}
+			else if(choice.equals("3")){
+				printsArrayBack(arr);
+			}
+			else if(choice.equals("4")){
+				System.out.println("Choose a number");
+				int choice3 = sc.nextInt();
+				printsNumber(arr, choice3);
+			}
+			else if(choice.equals("5")){
+				System.out.println("Choose another textfile");
+				String choice1 = sc.nextLine();
+				arr = fillArray(choice1);
+			}
+			else if(choice.equals("6")){
+				System.out.println("give a word");
+				String wordle = sc.nextLine();
+				System.out.println("there are " + checksArray(arr,textFile) + " occurences of this word");
+			}
+			else if(choice.equals("7")){
+				System.out.println("Most common word: " + mostCommon(arr));
+			}
 
 			System.out.println("----------");
 		}
@@ -42,7 +70,9 @@ class starter {
 		The printsArray method prints the entire array given.
 	*/
 	public static void printsArray(String[] arr){
-
+		for(int i = 0; i < arr.length; i++){
+			System.out.print(arr[i] + " ");
+		}
 	}
 
 
@@ -50,6 +80,18 @@ class starter {
 		The printsArrayBack method prints the entire array given in opposite order.
 	*/
 	public static void printsArrayBack(String[] arr){
+		int len = arr.length-1;
+		String temp = arr[len];
+		for(int x = 0; x < len-1; x++){
+			arr[x] = arr[len-1];
+			System.out.print(arr[x]);
+			len--;
+
+		}
+		arr[0] = temp;
+		System.out.print (arr[0]);
+
+
 
 	}
 
@@ -60,6 +102,21 @@ class starter {
 			This should immediately end the method.
 	*/
 	public static void printsNumber(String[] arr, int num){
+		int count = 0;
+		if(num > arr.length){
+			System.out.println("This number is too large try again");
+		}
+		else{
+			while(count < num){
+				if (count == num){
+					System.out.println(arr[count]);
+					break;
+				}
+				System.out.print(arr[count] + " ");
+				count++;
+			}
+		}
+	
 
 	}
 
@@ -70,8 +127,23 @@ class starter {
 		The count is returned to the call.
 	*/
 	public static int checksArray(String[] arr, String check){
+		int count = 0;
+		int otherCount =0;
+		while(true){
+			if(arr[count].equals(check)){
+				count++;
+			}
+			else{
+				arr[count] = arr[count];
+			}
+			otherCount++;
+			if(otherCount == arr.length-1){
+				break;
+			}
+		}
+		
 
-		return 0;	// Dummy value, delete when needed.
+		return count;	// Dummy value, delete when needed.
 	}
 
 
@@ -82,8 +154,14 @@ class starter {
 		Do this one last!
 	*/
 	public static String mostCommon(String[] arr){
+		String word = "";
+		for(int x = 0; x < arr.length-1; x++){
+			if(arr[x].equals(arr[x + 1])){
+				word = arr[x];
+			}
+		}
 
-		return "";	// Dummy value, delete when needed.
+		return word;	// Dummy value, delete when needed.
 	}
 
 

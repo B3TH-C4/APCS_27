@@ -48,7 +48,7 @@ class starter {
 					int work = (int) (Math.random()*(2-1) + 1);
 					if (work == 1){
 						System.out.println(" Yes.");
-						System.out.println("you then take their back and drag them to the ground and manage to get your hooks int (+6 points). what does your oppenent do in return?");
+						System.out.println("you then take their back and drag them to the ground and manage to get your hooks in (+6 points). what does your oppenent do in return?");
 						points += 6;
 						int opp = (int) (Math.random()*(3-1) + 1);
 						if (oppm == 1){
