@@ -29,7 +29,23 @@ class starter {
 
 		/* ----------------------------------------------------------------------------------------- */
 		// Start here, use the array passwords
+        int count = 0;
+        boolean one = passwords[].length() >= 8;
+        boolean two = passwords[].contains("!") || passwords[].contains("@") || passwords[].contains("#") || passwords[].contains("$") || passwords[].contains("%") || passwords[].contains("^") || passwords[].contains("&") || passwords[].contains("*");
+        while(count < passwords.length){
+            if(one){
+                System.out.println("Strength level of " + passwords[] + " is 1");
+            }
+            else if(two){
+                System.out.println("Strength level of " + passwords[] + " is 2");
+            }
+            else if(one && two){
+                 System.out.println("Strength level of " + passwords[] + " is 2");
+            }
 
+        }
+
+        
 		
 	}
 }
